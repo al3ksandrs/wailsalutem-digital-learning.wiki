@@ -1,1 +1,1 @@
-Welcome to the wailsalutem-digital-learning wiki!
+Please visit [this site](https://al3ksandrs.github.io/wailsalutem-digital-learning/) for this project's wiki.
